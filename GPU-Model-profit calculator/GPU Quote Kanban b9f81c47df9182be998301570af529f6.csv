@@ -1,0 +1,167 @@
+﻿Quote Card,GPU Type,Region,Unit Price,Total Cost,Contract Length (month),Delivery / RFS,Availability Signal,Quote Received
+GMI H100 — 1M renewal @ $1.80 (Sep 25),H100,,1.8,,1,Existing deployed H100 capacity; current $1.80 rate explicitly honored through end-October 2026,Current / Monitor,"September 25, 2026"
+GMI H100 — 12M with down payment @ $2.00 (Sep 29),H100,US,2,,12,"Existing deployed H100 capacity; current $1.80 rate honored through end-October, then 12M option",Inactive Quote,"September 29, 2026"
+Runcrate H100 Dubai 24M (Sep 10),H100,Middle East,2.15,,24,,Inactive Quote,"September 10, 2026"
+GMI H100 — extension through Dec 2026 @ $2.20 (Sep 25),H100,,2.2,,3,Existing H100 capacity; $2.20 extension option after end-October 2026,Inactive Quote,"September 25, 2026"
+Clarity H100 US 8 nodes — 18M / 20% @ $2.23 (Sep 24),H100,US,2.23,,18,2–4 weeks for KYC and delivery,Inactive Quote,"September 24, 2026"
+Clarity H100 US 8 nodes — 24M / 20% @ $2.25 (Sep 24),H100,US,2.25,,24,2–4 weeks for KYC and delivery,Inactive Quote,"September 24, 2026"
+Clarity H100 US 8 nodes — 12M / 30% @ $2.25 (Sep 24),H100,US,2.25,,12,2–4 weeks for KYC and delivery,Inactive Quote,"September 24, 2026"
+Akash H100 Dubai 10 nodes — 24M (Sep 22),H100,Middle East,2.25,,24,,Inactive Quote,"September 22, 2026"
+Vutlr H100,H100,,2.25,,,,Current / Monitor,
+http://Vast.ai H100 - docker,,,2.27,,,,Current / Monitor,
+Runcrate H100 Dubai 12M (Sep 10),H100,Middle East,2.29,,12,,Inactive Quote,"September 10, 2026"
+Clarity H100 US 24M (Sep 15),H100,US,2.29,,24,,Inactive Quote,"September 15, 2026"
+Clarity H100 US 8 nodes — 12M / 20% @ $2.31 (Sep 24),H100,US,2.31,,12,2–4 weeks for KYC and delivery,Inactive Quote,"September 24, 2026"
+Runcrate H100 — 3 now + 3 mid-Oct @ $2.38 (Sep 24),H100,,2.38,,,3 nodes available Sep 24; 3 more expected mid-October 2026,Inactive Quote,"September 24, 2026"
+Akash H100 Dubai 10 nodes — 12M (Sep 22),H100,Middle East,2.4,,12,,Inactive Quote,"September 22, 2026"
+PhysionLabs 4-6-H100 nodes,H100,,2.4,,12,,Current / Monitor,
+Exabits H100 VM,H100,,2.4,,,,Current / Monitor,
+Clarity H100 EU 12M (Sep 10),H100,Europe,2.55,,12,,Inactive Quote,"September 10, 2026"
+Vutlr MI355,MI355,,2.59,,,,Current / Monitor,
+andromeda H100 US 1Y,H100,US,2.6,,12,,Current / Monitor,
+Runcrate / Aeonmind H100 India 14 nodes — 12M / 25% @ $2.65 (Sep 25),H100,Asia Pacific,2.65,,12,Mid-October 2026; Netpreme passed because India is not currently in scope,Inactive Quote,"September 25, 2026"
+"RunPod H100 Community Cloud — SXM Live Spot — Oct 23, 2026",H100,,2.69,,,On-demand Pods across RunPod marketplace regions; actual regional stock must be checked at deployment.,Current / Monitor,"October 23, 2026"
+"1Legion H100 SXM — 12M @ $2.70 ",H100,,2.7,,12,,Inactive Quote,"September 23, 2026"
+MassedCompute H100,H100,,2.73,,,,Current / Monitor,
+Google Cloud H100 Mega — 36M CUD @ $2.78 (Sep 25),H100,,2.78,,36,Allocation opening; 3-year bids strongly preferred; RFS/region not yet confirmed,Inactive Quote,"September 25, 2026"
+Clarity H200 Korea 12M (Sep 10),H200,Asia Pacific,2.78,,12,,Inactive Quote,"September 10, 2026"
+Compute Exchange — H100 — US — 64 nodes — early Nov 2026,H100,US,2.8,,,Expected available first week of November 2026 in the US.,Inactive Quote,"October 2, 2026"
+"Akash H200 Georgia 4 nodes — revised $2.80 (Sep 24, expired)",H200,US,2.8,,,Available then; decision required by EOD Sep 24,Inactive Quote,"September 24, 2026"
+Akash H200 Georgia 4 nodes — revised (Sep 22),H200,US,2.85,,,,Inactive Quote,"September 22, 2026"
+Compute Exchange H200 — 3 nodes / 12M @ $2.86 (Sep 28),H200,,2.86,,12,Potentially available; exact RFS not stated,Inactive Quote,"September 28, 2026"
+"Hyperbolic H100 Live Marketplace Reference — Oct 23, 2026",H100,,2.89,,,"Marketplace alert repeatedly matched the requested H100 filter of 8+ GPUs on October 22–23, 2026; exact provider, region and live price require dashboard confirmation.",Current / Monitor,"October 23, 2026"
+DeepInfra H100 On-demand — $2.90 effective Nov 9,H100,,2.9,,,,Current / Monitor,
+Runcrate H200 Korea 12M (Sep 10),H200,Asia Pacific,2.95,,12,,Inactive Quote,"September 10, 2026"
+"andromeda H100 US West 1Y ",H100,US West,2.96,,12,,Current / Monitor,
+"DigitalOcean MI355X Spot — Oct 7, 2026",MI355,US,2.97,,,Spot capacity; availability varies by region and real-time idle capacity.,Inactive Quote,"October 7, 2026"
+VESSL H100 On-demand (Sep 1),H100,Other,2.98,,,,Current / Monitor,"August 25, 2026"
+http://Hosted.ai H100 US 4 nodes (Sep 22),H100,US,2.99,,12,,Inactive Quote,"September 22, 2026"
+Akash H200 Korea 6 nodes — revised (Sep 22),H200,Asia Pacific,3,,,,Inactive Quote,"September 22, 2026"
+Akash H200 Georgia US 4+ nodes (Sep 22),H200,US,3,,,,Inactive Quote,"September 22, 2026"
+Akash H200 Korea 6 nodes (Sep 22),H200,Asia Pacific,3.15,,,,Inactive Quote,"September 22, 2026"
+Hyperstack H100 VM,H100,,3.2,,,,Current / Monitor,
+Verda H100,H100,,3.25,,,,Inactive Quote,
+Compute Exchange — H200 South Africa — 12 nodes — 6M / 100% @ $3.30,H200,Other,3.3,,6,"South Africa; at least Tier 3; virtualized with InfiniBand passthrough. Provider said RFS next week or the following as of Oct 23 (approximately Oct 26–Nov 8, 2026).",Current / Monitor,"October 23, 2026"
+Compute Exchange H200 — 64 nodes Dec 2026 / 12M @ $3.30 (Sep 25),H200,,3.3,,12,Potentially available December 2026,Inactive Quote,"September 25, 2026"
+Akash H200 Japan 10 nodes (Sep 22),H200,Asia Pacific,3.3,,,,Inactive Quote,"September 22, 2026"
+"http://Latitude.sh H100 Hourly Live Spot — Oct 23, 2026",H100,US,3.37,,,"H100 g3.h100.small availability alert confirmed Dallas stock on October 22, 2026; current stock may still sell out quickly.",Current / Monitor,"October 23, 2026"
+Compute Exchange — H200 South Africa — 12 nodes — 3M / 100% @ $3.40,H200,Other,3.4,,3,"South Africa; at least Tier 3; virtualized with InfiniBand passthrough. Provider said RFS next week or the following as of Oct 23 (approximately Oct 26–Nov 8, 2026).",Current / Monitor,"October 23, 2026"
+Compute Exchange — H200 South Africa — 12 nodes — 6M / 50% @ $3.40,H200,Other,3.4,,6,"South Africa; at least Tier 3; virtualized with InfiniBand passthrough. Provider said RFS next week or the following as of Oct 23 (approximately Oct 26–Nov 8, 2026).",Current / Monitor,"October 23, 2026"
+Manifold / Targon — H200 — Europe — up to 5 nodes — 3–6M @ $3.40 — immediate,H200,Europe,3.4,,,Up to 5 H200 nodes in Europe; stated immediate availability.,Inactive Quote,"October 6, 2026"
+"Verda H100 On-demand — Oct 7, 2026",H100,Europe,3.48,,,Self-service on-demand where capacity is available.,Current / Monitor,"October 7, 2026"
+"Hyperbolic H200 Live Marketplace Reference — Oct 23, 2026",H200,,3.49,,,Marketplace/on-demand capacity; actual provider inventory and price fluctuate and require dashboard confirmation.,Current / Monitor,"October 23, 2026"
+DeepInfra H200 On-demand — $3.49 effective Nov 9,H200,,3.49,,,,Current / Monitor,
+Compute Exchange — H200 South Africa — 12 nodes — 3M / 50% @ $3.50,H200,Other,3.5,,3,"South Africa; at least Tier 3; virtualized with InfiniBand passthrough. Provider said RFS next week or the following as of Oct 23 (approximately Oct 26–Nov 8, 2026).",Current / Monitor,"October 23, 2026"
+Clarity — H200 VM — Europe — up to 5 nodes — 3–6M @ $3.54 — immediate,H200,Europe,3.54,,,Up to 5 H200 VM nodes in Europe; stated immediate availability.,Inactive Quote,"October 6, 2026"
+"RunPod H200 Community Cloud Live Spot — Oct 23, 2026",H200,,3.59,,,On-demand Pods across RunPod marketplace regions; actual regional stock must be checked at deployment.,Current / Monitor,"October 23, 2026"
+Google Cloud H100 Mega — 12M CUD @ $3.70 (Sep 25),H100,,3.7,,12,Allocation opening; competitive bid required; RFS/region not yet confirmed,Inactive Quote,"September 25, 2026"
+Verda GB300 36M/50%  @ $ 3.95 March-2027,GB300,Europe,3.95,,36,March 2027,Coming Inventory,"September 25, 2026"
+Runpod H200 VM 12M / 8 nodes (Sep 21),H200,,3.95,,12,,Inactive Quote,"September 21, 2026"
+"RunPod H100 Secure Cloud — SXM Live Spot — Oct 23, 2026",H100,,3.99,,,On-demand Pods across RunPod marketplace regions; actual regional stock must be checked at deployment.,Current / Monitor,"October 23, 2026"
+1Legion B300 Air — 60M @ $4.10 (Sep 23),B300,,4.1,,60,,Inactive Quote,"September 23, 2026"
+"Verda GB300 36M/25%  @ $ 4.2 March-2027 ",GB300,Europe,4.2,,36,March 2027,Coming Inventory,"September 25, 2026"
+Clarity B300 US/Canada 36M (Sep 15),B300,US,4.21,,36,,Inactive Quote,"September 15, 2026"
+Runcrate B300 India 60M / 35% (Sep 10),B300,Asia Pacific,4.28,,60,,Inactive Quote,"September 10, 2026"
+Runcrate B300 India 60M / 30% (Sep 10),B300,Asia Pacific,4.36,,60,,Inactive Quote,"September 23, 2026"
+"VESSL H200 On-request — Oct 7, 2026",H200,,4.38,,,On request; not listed as self-serve.,Inactive Quote,"October 7, 2026"
+Aeonmind — B300 — Canada — 32 nodes — 60M @ $4.38 — Dec 2026,B300,Canada,4.38,,60,32 B300 nodes expected online in Canada in December 2026.,Inactive Quote,"October 6, 2026"
+1Legion B300 Liquid — 60M @ $4.50 (Sep 23),B300,,4.5,,60,,Inactive Quote,"September 23, 2026"
+DigitalOcean MI355X Spot (Sep 23),MI355,US,4.5,,,,Inactive Quote,"September 23, 2026"
+Phala H200 Korea 6 nodes (Sep 23),H200,Asia Pacific,4.5,,,Exact RFS not stated; reconfirm before use,Inactive Quote,"September 23, 2026"
+http://hosted.ai — B300 Dallas — 36M @ $4.60 — January RFS to confirm,B300,US,4.6,,36,"Dallas, Texas; January 2027 deployment. Netpreme asked whether the table RFS is January 5; provider has not yet confirmed the exact date.",Current / Monitor,"October 23, 2026"
+Clarity — B300 Canada — 8 nodes — 36M flat $4.74 — RFS Dec 1 / Jan 15,B300,Canada,4.74,,36,"4 nodes RFS December 1, 2026; 4 additional nodes RFS January 15, 2027; same fabric.",Coming Inventory,"October 20, 2026"
+http://hosted.ai — B300 Dallas — 32 nodes — 36M @ $4.75 — RFS Feb 15,B300,US,4.75,,36,"Dallas, Texas; 32 nodes / 256 GPUs; RFS February 15, 2027.",Coming Inventory,"October 22, 2026"
+Clarity — B300 Canada — 8 nodes — 36M step-down avg $4.78 — RFS Dec 1 / Jan 15,B300,Canada,4.78,,36,"4 nodes RFS December 1, 2026; 4 additional nodes RFS January 15, 2027; same fabric.",Coming Inventory,"October 20, 2026"
+Ornn — B300 Sweden — 12 nodes — 36M @ $4.80 — RFS Jan 1,B300,Europe,4.8,,36,"Conservative start January 1, 2027; provider is optimistic about partial or full December delivery.",Coming Inventory,"October 22, 2026"
+YOTTA GB300  — 36M @ $4.8,GB300,,4.8,,36,"Ideally delivery by December, but if things don’t go smoothly, by February next year at the latest.",Current / Monitor,
+"Ornn — GB300 NVL72 — US East — 864 GPUs — Jan 25, 2027 — $4.85",GB300,US East,4.85,,36,"Contract service window: January 25, 2027 through January 25, 2030.",Coming Inventory,"October 6, 2026"
+DeepInfra B200 On-demand — $4.89 effective Nov 9,B200,,4.89,,,,Current / Monitor,
+1Legion B300 Air — 36M @ $4.90 (Sep 23),B300,,4.9,,36,,Inactive Quote,"September 23, 2026"
+Runcrate B300 India 36M / 35% (Sep 10),B300,Asia Pacific,4.91,,36,,Inactive Quote,"September 10, 2026"
+"Compute Exchange — GB300 NVL72 — US Central — up to 5,184 GPUs — 60M @ $4.94",GB300,US,4.94,,60,"US Central; go-live January 2027; up to 5,184 GB300 NVL72 GPUs. Listing may be splittable.",Coming Inventory,"October 23, 2026"
+http://hosted.ai GB300-MA- 36M/30%  @ $ 4.95 - Jan 2027,GB300,,4.95,,36,"January 2027 target
+stated 14–18 week lead time ",Current / Monitor,
+Clarity — B300 Canada — 1 node — 12M @ $4.97 — RFS end-Nov,B300,Canada,4.97,,12,1 node available end of November 2026; expansion of 1–2 more nodes indicated shortly.,Coming Inventory,"October 21, 2026"
+"YOTTA GB300  — 36M @ $5.00 ",GB300,,5,,36,"Ideally delivery by December, but if things don’t go smoothly, by February next year at the latest.",Current / Monitor,
+1Legion B300 Liquid — 36M @ $5.00 (Sep 23),B300,,5,,36,,Inactive Quote,"September 23, 2026"
+Runcrate B300 India 36M / 30% (Sep 10),B300,Asia Pacific,5.01,,36,,Inactive Quote,"September 23, 2026"
+"Compute Exchange — GB300 NVL72 — US South — up to 3,488 GPUs — 48M @ $5.10",GB300,US,5.1,,48,"US South; go-live March 2027; up to 3,488 GB300 NVL72 GPUs. Listing may be splittable.",Coming Inventory,"October 23, 2026"
+"http://vast.ai GB300 Ohio 60M @ $5.10- partner Cambridge Nexus
+",GB300,US,5.1,,60,"Contractual committed RFS: February 1, 2027, per Dmitry on October 2. Supplier says the allocation requires a fast decision.",Current / Monitor,"September 24, 2026"
+"Turboscale GB300 — 36M / 20% @ $5.10 (Sep 23) - 
+• partner Cambridge Nexus",GB300,,5.1,,36,Feb 2027,Current / Monitor,"September 23, 2026"
+"1Legion GB300 — 60M @ $5.20 ",GB300,,5.2,,60,3 existing units: 4–5 weeks Additional units: 12–16 weeks,Current / Monitor,"September 23, 2026"
+Axe GB300 NVL72 — 36M / 30% @ $5.25 (Sep 24),GB300,US East,5.25,,36,January 2027 target discussed; exact RFS unconfirmed; earlier delivery challenging,Current / Monitor,"September 24, 2026"
+"RunPod H200 Secure Cloud Live Spot — Oct 23, 2026",H200,,5.29,,,On-demand Pods across RunPod marketplace regions; actual regional stock must be checked at deployment.,Current / Monitor,"October 23, 2026"
+Turboscale GB300 — 36M / 15% @ $5.30 (Sep 23),GB300,,5.3,,36,TBD,Current / Monitor,"September 23, 2026"
+Aeonmind — B300 — Canada — 32 nodes — 36M @ $5.38 — Dec 2026,B300,Canada,5.38,,36,32 B300 nodes expected online in Canada in December 2026.,Inactive Quote,"October 6, 2026"
+Axe GB300 NVL72 — 24M / 40% @ $5.40 (Sep 24),GB300,US East,5.4,,24,January 2027 target discussed; exact RFS unconfirmed; earlier delivery challenging,Current / Monitor,"September 24, 2026"
+http://vast.ai GB300 Ohio 48M @ $5.40- partner Cambridge Nexus,GB300,US,5.4,,48,"Contractual committed RFS: February 1, 2027, per Dmitry on October 2. Supplier says the allocation requires a fast decision.",Current / Monitor,"September 24, 2026"
+VESSL GB300 NVL72 US East — 36M / 20% @ $5.44 (Oct 1),GB300,US East,5.44,,36,US East GB300 NVL72: 12 racks RFS January 2027; additional 42 racks RFS March 2027,Current / Monitor,"October 1, 2026"
+"DigitalOcean MI355X Spot — Oct 23, 2026",MI355,US,5.5,,,Spot capacity; availability varies by region and idle capacity.,Current / Monitor,"October 23, 2026"
+http://hosted.ai — B300 Dallas — 32 nodes — 24M @ $5.50 — RFS Feb 15,B300,US,5.5,,24,"Dallas, Texas; 32 nodes / 256 GPUs; RFS February 15, 2027.",Coming Inventory,"October 22, 2026"
+Axe GB300 NVL72 Massachusetts 12M @ $5.50 — Aug 10 - Special Price,GB300,US East,5.5,,12,Quote Expired,Inactive Quote,"August 10, 2026"
+Clarity — B300 — USA — 16 nodes — 36M @ $5.51 — RFS Nov 14,B300,US,5.51,,36,"16 B300 nodes in the USA; RFS November 14, 2026.",Inactive Quote,"October 6, 2026"
+Nebius — GB300 NVL72 — 1 rack — 48M — Feb–Mar 2027,GB300,,5.7,,48,Presale capacity expected February or March 2027; exact site and firm RFS pending.,Coming Inventory,"October 2, 2026"
+Runcrate B300 India 24M / 50% (Sep 23),B300,Asia Pacific,5.79,,24,,Inactive Quote,"September 23, 2026"
+VESSL GB300 NVL72 US East — 24M / 20% @ $5.84 (Oct 1),GB300,US East,5.84,,24,US East GB300 NVL72: 12 racks RFS January 2027; additional 42 racks RFS March 2027,Current / Monitor,"October 1, 2026"
+"VESSL B200 On-request — Oct 7, 2026",B200,,5.88,,,On request; not listed as self-serve.,Inactive Quote,"October 7, 2026"
+DeepInfra B300 On-demand — $5.89 effective Nov 9,B300,,5.89,,,,Current / Monitor,
+Turboscale GB300 — 24M @ $5.90 (Sep 23),GB300,,5.9,,24,Feb 2027,Current / Monitor,"September 23, 2026"
+http://vast.ai GB300 Ohio 36M @ $5.95 - partner Cambridge Nexus,GB300,US,5.95,,36,"Contractual committed RFS: February 1, 2027, per Dmitry on October 2. Supplier says the allocation requires a fast decision.",Current / Monitor,"September 24, 2026"
+http://hosted.ai GB300-MA- 24M/30% @ $ 5.95 - Jan 2027,GB300,,5.95,,24,"January 2027 target
+stated 14–18 week lead time ",Current / Monitor,
+Clarity — B300 — USA — 16 nodes — 24M @ $5.96 — RFS Nov 14,B300,US,5.96,,24,"16 B300 nodes in the USA; RFS November 14, 2026.",Inactive Quote,"October 6, 2026"
+"RunPod B200 Community Cloud Live Spot — Oct 23, 2026",B200,,5.98,,,On-demand Pods across RunPod marketplace regions; actual regional stock must be checked at deployment.,Current / Monitor,"October 23, 2026"
+NextGen Cloud — GB300 NVL72 — 1 rack — 36M ballpark @ $6.00 — RFS pending,GB300,Europe,6,,36,Provisioning and delivery timing pending seller confirmation.,Current / Monitor,"October 6, 2026"
+Manifold/Targon B300 Denver — revised $6.00 (Sep 30),B300,US,6,,,Sep 30 quoted capacity was depleted: 8 B300 nodes sold Oct 1. Two nodes remain occupied with no firm release date; additional Manifold-owned/partner supply is expected in Austin in 2–4 weeks.,Inactive Quote,"September 30, 2026"
+"1Legion GB300 — 36M @ $6.00 ",GB300,,6,,36,3 existing units: 4–5 weeks Additional units: 12–16 weeks,Current / Monitor,"September 23, 2026"
+Targon/Manifold B300 Denver — 12M / 25% @ $6.15 (Sep 29),B300,US,6.15,,12,"4 B300 nodes available immediately via Targon; 10 Denver nodes online, 16 more expected within weeks",Inactive Quote,"September 29, 2026"
+"DigitalOcean B300 Spot — Oct 23, 2026",B300,US,6.17,,,Spot capacity; availability varies by region and idle capacity.,Current / Monitor,"October 23, 2026"
+Targon/Manifold B300 Denver — 12M / 0% @ $6.25 (Sep 29),B300,US,6.25,,12,"4 B300 nodes available immediately via Targon; 10 Denver nodes online, 16 more expected within weeks",Inactive Quote,"September 29, 2026"
+VESSL GB300 NVL72 US East — 12M / 20% @ $6.27 (Oct 1),GB300,US East,6.27,,12,US East GB300 NVL72: 12 racks RFS January 2027; additional 42 racks RFS March 2027,Current / Monitor,"October 1, 2026"
+Clarity — B300 — USA — 16 nodes — 12M @ $6.32 — RFS Nov 14,B300,US,6.32,,12,"16 B300 nodes in the USA; RFS November 14, 2026.",Inactive Quote,"October 6, 2026"
+Clarity — B300 — USA — 16 nodes — 6M @ $6.48 — RFS Nov 14,B300,US,6.48,,6,"16 B300 nodes in the USA; RFS November 14, 2026.",Inactive Quote,"October 6, 2026"
+"Compute Exchange — GB300 NVL72 — US West — up to 1,152 GPUs — 36M @ $6.50",GB300,US West,6.5,,36,"US West; go-live February 2027; up to 1,152 GB300 NVL72 GPUs. Listing may be splittable.",Coming Inventory,"October 23, 2026"
+Targon/Manifold B300 Denver — 6M / 25% @ $6.68 (Sep 29),B300,US,6.68,,6,"4 B300 nodes available immediately via Targon; 10 Denver nodes online, 16 more expected within weeks",Inactive Quote,"September 29, 2026"
+Nebius — GB300 NVL72 — 1 rack — 36M — Feb–Mar 2027,GB300,,6.7,,36,Presale capacity expected February or March 2027; exact site and firm RFS pending.,Coming Inventory,"October 2, 2026"
+Clarity B300 US 6M (Sep 23),B300,US,6.76,,6,November 2026; exact RFS unconfirmed,Inactive Quote,"September 23, 2026"
+Targon/Manifold B300 Denver — 6M / 0% @ $6.80 (Sep 29),B300,US,6.8,,6,"4 B300 nodes available immediately via Targon; 10 Denver nodes online, 16 more expected within weeks",Inactive Quote,"September 29, 2026"
+"VOLT / Compute Exchange — B300 SXM — Europe West — 56 GPUs — Nov 1, 2026 — $6.86",B300,Europe,6.86,,3,"Go-live November 1, 2026. Provider discussion indicated the cluster should be live about two weeks beforehand for testing, with earlier October delivery possible if validation finishes early.",Inactive Quote,"October 6, 2026"
+Targon/Manifold B300 Denver — 4M / 25% @ $6.86 (Sep 29),B300,US,6.86,,4,"4 B300 nodes available immediately via Targon; 10 Denver nodes online, 16 more expected within weeks",Inactive Quote,"September 29, 2026"
+"RunPod B300 Community Cloud Live Spot — Oct 23, 2026",B300,,6.94,,,On-demand Pods across RunPod marketplace regions; actual regional stock must be checked at deployment.,Current / Monitor,"October 23, 2026"
+Targon/Manifold B300 Denver — 4M / 0% @ $6.95 (Sep 29),B300,US,6.95,,4,"4 B300 nodes available immediately via Targon; 10 Denver nodes online, 16 more expected within weeks",Inactive Quote,"September 29, 2026"
+"Manifold/Targon B300 — M2M @ $7.25, current nodes occupied (Oct 1)",B300,US,7.25,,1,Two current B300 nodes are occupied with no firm release date; additional Manifold-owned supply expected in Austin in about 2–4 weeks.,Inactive Quote,"October 1, 2026"
+"VESSL B300 On-request — Oct 7, 2026",B300,,7.38,,,On request; not listed as self-serve.,Inactive Quote,"October 7, 2026"
+Verda B300 VM,B300,,7.5,,,,Current / Monitor,
+"RunPod B200 Secure Cloud Live Spot — Oct 23, 2026",B200,,7.99,,,On-demand Pods across RunPod marketplace regions; actual regional stock must be checked at deployment.,Current / Monitor,"October 23, 2026"
+"http://Latitude.sh B300 Hourly Live Spot — Oct 23, 2026",B300,,8,,,Public starting rate; real-time regional stock was not confirmed on the public page.,Current / Monitor,"October 23, 2026"
+"DigitalOcean B300 Spot — Oct 7, 2026",B300,US,8,,,Spot capacity; availability varies by region and real-time idle capacity.,Inactive Quote,"October 7, 2026"
+Nebius — GB300 NVL72 — 1 rack — 24M — Feb–Mar 2027,GB300,,8.25,,24,Presale capacity expected February or March 2027; exact site and firm RFS pending.,Coming Inventory,"October 2, 2026"
+Targon/Manifold B300 Denver — on-demand @ $8.50 (Sep 29),B300,US,8.5,,,"4 B300 nodes available immediately via Targon; 10 Denver nodes online, 16 more expected within weeks",Inactive Quote,"September 29, 2026"
+Clarity B300 US — 4 VMs on-demand @ $8.50 (Sep 29),B300,US,8.5,,,Immediate; 4 B300 VMs just came online in the US,Inactive Quote,"September 29, 2026"
+"RunPod B300 Secure Cloud Live Spot — Oct 23, 2026",B300,,8.99,,,On-demand Pods across RunPod marketplace regions; actual regional stock must be checked at deployment.,Current / Monitor,"October 23, 2026"
+Spheron Reserve — H200 NVL — India — 2 nodes / 16 GPUs — 12M — price pending,H200,Asia Pacific,,,12,"India; 2 bare-metal nodes / 16 H200 NVL GPUs; go-live November 20, 2026. Price available by request.",Coming Inventory,"October 23, 2026"
+Manifold — H100 — 5 GPUs available now; more in 4 weeks — price pending,H100,US,,,,"5 H100 GPUs available October 22, 2026; additional capacity expected in approximately four weeks.",Current / Monitor,"October 22, 2026"
+Aeonmind — B300 — Japan — 16 nodes — price pending — late Oct 2026,B300,Asia Pacific,,,,"16 B300 nodes in Japan stated ready in about two weeks from Oct 6, 2026.",Inactive Quote,"October 6, 2026"
+"FPT Smart Cloud — B300 PoC — Vietnam — 1 node / 8 GPUs — Oct 26–Nov 1, 2026",B300,Asia Pacific,,,,"One-node B300 PoC (8 GPUs, 1 Gbps) reserved for October 26–November 1, 2026. First 2 days are free; the additional 5 days are chargeable, with price pending. Production capacity cannot roll directly from this PoC; larger B300 capacity is expected January 2027.",Inactive Quote,"October 7, 2026"
+VOLT — B200 or B300 — Netherlands — 128 nodes — Q2 2027 — price pending,,Europe,,,,Planned Q2 2027 cluster; exact RFS pending.,Inactive Quote,"October 6, 2026"
+VOLT — B200 or B300 — Netherlands — 128 nodes — Q1 2027 — price pending,,Europe,,,,Planned Q1 2027 cluster; described as roughly three months out. Exact RFS pending.,Inactive Quote,"October 6, 2026"
+"Ornn GB300 — 8 racks / 1-rack accepted, early Feb RFS (Oct 1)",GB300,,,,,8 GB300 racks available; 1-rack order accepted. Early February 2027 delivery if moved forward this week.,Current / Monitor,"October 1, 2026"
+"Turboscale B300 — 8 HGX systems / 24M / 20%, 90–120d RFS (Oct 1)",B300,,,,24,"8 HGX B300 systems / 64 GPUs expected in about 90–120 days (approximately Dec 30, 2026 to Jan 29, 2027).",Inactive Quote,"October 1, 2026"
+FPT Smart Cloud B300 — 50-node cluster Jan 2027 (pricing TBD),B300,Asia Pacific,,,,New 50-node B300 cluster expected to go live around January 2027,Coming Inventory,"September 27, 2026"
+Clarity H100 transition inventory — Oct / India + London (pricing TBD),H100,,,,,2 nodes expected October; separate transition inventory: 2 India + 2 London,Current / Monitor,"September 24, 2026"
+GCore GB300 — April 2027 project (pricing TBD),GB300,,,,,April 2027 project; inclusion depends on requested volume,Coming Inventory,"September 24, 2026"
+OVHcloud H100 / B300 — requirements call (quote pending),GB300,,,,,TBD after Sep 25 sourcing discussion,Current / Monitor,
+Amaryllo Inc.,GB300,,,,36,"Usually 3 to 4 months this is manufacture lead time ",Current / Monitor,
+Andromeda GB300 — supplier status check (pricing/RFS pending),GB300,,,,,Most likely end of Q4 2026; October not expected; final supplier confirmation pending,Current / Monitor,"September 25, 2026"
+"FarmGPU GB300 — ",GB300,,,,,,Current / Monitor,
+OBC,GB300,,,,60,"Dec 2026, India  or Sri Lanka",Current / Monitor,
+Phala 4 NVIDIA DGX servers — December (GPU TBD),,,,,,4 NVIDIA DGX servers expected December 2026; exact model/RFS TBD,Current / Monitor,
+"Runcrate B300 US 2–32 nodes (pricing TBD, Sep 23)",B300,US,,,,,Current / Monitor,
+Manifold H100 London 2 nodes (Sep 22),H100,United Kingdom,,,,,Inactive Quote,"September 22, 2026"
+DigitalOcean MI355X,MI355,,,,,,Current / Monitor,
+Crusoe MI355X,MI355,,,,,,Current / Monitor,
+Radiant H100- BM,,,,,,,Current / Monitor,
+PhysionLabs H200,H200,,,,0.5,,Current / Monitor,
+PhysionLabs - 2*H100 nodes,,,,,,,Current / Monitor,

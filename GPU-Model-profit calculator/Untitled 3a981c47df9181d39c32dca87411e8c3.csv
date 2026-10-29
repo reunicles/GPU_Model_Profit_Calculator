@@ -1,0 +1,5 @@
+﻿Capacity Bucket,GPU Type,Region,Need,Contracted Supply,Customer Contracted,Available Inventory,Customer Intention,Source Target
+H100 — Set Region,H100,Other,0,0,0,0,0,0
+GB300 — Set Region,GB300,Other,0,0,0,0,0,0
+B300 — Set Region,B300,Other,0,0,0,0,0,0
+B200 — Set Region,B200,Other,0,0,0,0,0,0

@@ -1,0 +1,27 @@
+month,window,rank,model,provider,tokens_Btok,delta,confidence,source_url
+2026-10,week,1,DeepSeek V4.1 Flash,DeepSeek,25700.0,-31%,V,https://openrouter.ai/rankings
+2026-10,week,2,DeepSeek V4.1 Flash 1017,DeepSeek,16500.0,new,V,https://openrouter.ai/rankings
+2026-10,week,3,GLM 5.3 Flash,Z.ai,11300.0,-12%,V,https://openrouter.ai/rankings
+2026-10,week,4,MiniMax M3.1 Flash (free) [ex Space Bunny],MiniMax,10300.0,new,V,https://openrouter.ai/rankings
+2026-10,week,5,MiMo-V2.6-Flash,Xiaomi,8570.0,-25%,V,https://openrouter.ai/rankings
+2026-10,month,1,DeepSeek V4.1 Flash,DeepSeek,125000.0,+440%,V,https://openrouter.ai/rankings
+2026-10,month,2,Space Bunny Alpha (=MiniMax M3.1 Flash),Stealth→MiniMax,56700.0,new,V,https://openrouter.ai/rankings
+2026-10,month,3,GLM 5.3 Flash,Z.ai,51000.0,+4%,V,https://openrouter.ai/rankings
+2026-10,month,4,MiMo-V2.6-Flash,Xiaomi,39900.0,>999%,V,https://openrouter.ai/rankings
+2026-10,month,5,Hy4 preview,Tencent,34300.0,-30%,V,https://openrouter.ai/rankings
+2025-11,month,1,DeepSeek family (per-author share),DeepSeek,14370.0,,R,https://openrouter.ai/assets/State-of-AI.pdf
+2025-11,month,2,Qwen family,Alibaba,5590.0,,R,https://openrouter.ai/assets/State-of-AI.pdf
+2025-11,month,3,Meta Llama family,Meta,3960.0,,R,https://openrouter.ai/assets/State-of-AI.pdf
+2025-11,month,4,Mistral family,Mistral AI,2920.0,,R,https://openrouter.ai/assets/State-of-AI.pdf
+2025-11,month,5,OpenAI OSS family,OpenAI,1650.0,,R,https://openrouter.ai/assets/State-of-AI.pdf
+2026-01,month,1,DeepSeek family <10% weekly token flow,DeepSeek,,declining,R,https://openrouter.ai/blog/insights/deepseek-v4-adoption
+2026-02,month,1,MiniMax M2.5,MiniMax,4550.0,,N,https://presenc.ai/research/openrouter-model-usage-rankings-2026
+2026-02,month,2,Kimi K2.5,Moonshot,4020.0,,N,https://presenc.ai/research/openrouter-model-usage-rankings-2026
+2026-03,month,1,MiMo-V2-Pro,Xiaomi,,rising,N,https://presenc.ai/research/openrouter-model-usage-rankings-2026
+2026-04,month,1,MiMo-V2-Pro,Xiaomi,4650.0,monthly lead,N,https://presenc.ai/research/openrouter-model-usage-rankings-2026
+2026-05,month,1,DeepSeek V4 / V4-Flash,DeepSeek,,#1 since mid-May,R,https://openrouter.ai/blog/insights/deepseek-v4-adoption
+2026-06,week,1,DeepSeek V4 Flash,DeepSeek,5220.0,~18% wk share,R+N,https://pro.stockalarm.io/blog/openrouter-llm-rankings-investor-analysis
+2026-07,month,1,(open-weight share peaked ~79% early Jul),—,,structural,R,https://openrouter.ai/data/newsletter/the-token-state-of-play
+2026-08,month,1,GPT-5.6 Luna promo spike (OpenAI spend >50%),OpenAI,,promo window,R,https://openrouter.ai/data/newsletter/the-token-state-of-play
+2026-09,month,1,DeepSeek V4.1 Flash; Chinese labs 69% wk tokens w/c Sep-14,DeepSeek,,,R,https://openrouter.ai/data/newsletter/the-token-state-of-play
+2026-09,month,2,"Space Bunny Alpha (stealth, launched Sep 23)",Stealth,3990.0,daily 3.99T Sep-28,R+N,https://cellcog.ai/blog/what-is-space-bunny-alpha

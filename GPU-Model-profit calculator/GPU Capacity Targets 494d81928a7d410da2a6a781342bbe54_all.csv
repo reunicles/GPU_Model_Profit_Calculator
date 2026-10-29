@@ -1,0 +1,5 @@
+﻿Capacity Bucket,Available Inventory,Contracted Supply,Customer Contracted,Customer Intention,Customer Opportunities,GPU Type,Last Updated,Need,Planning Notes,Region,Source Target,Supply Quotes
+H100 — Set Region,0,0,0,0,,H100,"July 26, 2026 10:23 AM",0,"Duplicate this row for each region where H100 capacity is needed, then rename it to H100 — Region.",Other,0,
+GB300 — Set Region,0,0,0,0,,GB300,"July 26, 2026 10:23 AM",0,"Duplicate this row for each region where GB300 capacity is needed, then rename it to GB300 — Region.",Other,0,
+B300 — Set Region,0,0,0,0,,B300,"July 26, 2026 10:23 AM",0,"Duplicate this row for each region where B300 capacity is needed, then rename it to B300 — Region.",Other,0,
+B200 — Set Region,0,0,0,0,,B200,"July 26, 2026 10:23 AM",0,"Duplicate this row for each region where B200 capacity is needed, then rename it to B200 — Region.",Other,0,
